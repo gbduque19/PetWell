@@ -1,0 +1,12 @@
+{
+  "name": "PetWell",
+  "short_name": "PetWell",
+  "description": "Benefício corporativo pet, modelo Gympass.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAFBFC",
+  "theme_color": "#1B4F72",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

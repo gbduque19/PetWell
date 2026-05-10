@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64">
+  <rect width="56" height="56" x="4" y="4" rx="14" fill="#1B4F72"/>
+  <path fill="#fff" d="M20 28c0 3-2 5-4 5s-4-2-4-5 2-5 4-5 4 2 4 5Zm32 0c0 3-2 5-4 5s-4-2-4-5 2-5 4-5 4 2 4 5ZM26 20c0 3-2 6-4 6s-4-3-4-6 2-6 4-6 4 3 4 6Zm20 0c0 3-2 6-4 6s-4-3-4-6 2-6 4-6 4 3 4 6Zm-14 14c-7 0-13 7-13 14 0 4 3 8 7 8 2 0 4-1 6-2 1 0 3 0 5 1 2 1 4 1 6 1 4 0 7-4 7-8 0-7-6-14-13-14Z"/>
+  <circle cx="42" cy="38" r="3" fill="#F39C12"/>
+  <text x="78" y="42" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="26" font-weight="800" fill="#1B4F72">Pet<tspan fill="#F39C12">Well</tspan></text>
+</svg>
